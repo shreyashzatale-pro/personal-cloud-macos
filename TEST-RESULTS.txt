@@ -1,0 +1,14 @@
+Integration smoke test (real rclone crypt backed by temporary local storage): PASS
+- Login/logout and unauthenticated protection
+- CSRF validation
+- Folder creation and directory rename
+- Encrypted upload and duplicate rejection
+- File listing and full download
+- HTTP partial/range download
+- Rename, move to Trash, restore
+- Invalid path rejection
+- Verified test storage does not expose plaintext file name or contents
+JavaScript syntax check: PASS
+macOS shell script syntax check (Bash): PASS
+Browser integration test: not run successfully because the local Chromium executable was unavailable in the testing environment.
+Not tested: live Google OAuth, live Tailscale HTTPS, macOS launchd startup, Apple hardware, automated Android background backup (not implemented).
