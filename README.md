@@ -1,4 +1,8 @@
 # Personal Cloud for macOS
+
+![Personal Cloud for macOS — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
 Version 1.0 · Single-user private cloud
 
 Your MacBook runs the dashboard. Google Drive holds the actual files, encrypted by rclone before upload. Tailscale Serve provides a private HTTPS address available on your approved devices, including Android, even when they are using different networks.
